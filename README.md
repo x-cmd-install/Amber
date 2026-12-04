@@ -48,12 +48,12 @@ Total: **20,822** lines of code across **202** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 3 | 6 | 1 | 8 | 4 |
-| last60d | 2026-10-03 | 1 | 7 | 6 | 1 | 10 | 11 |
-| 90d | 2026-09-03 | 1 | 13 | 7 | 2 | 11 | 18 |
-| last180d | 2026-06-05 | 1 | 47 | 7 | 15 | 20 | 50 |
-| 360d | 2025-12-07 | 2 | 158 | 7 | 71 | 51 | 159 |
-| last720d | 2024-12-12 | 5 | 276 | 7 | 152 | 64 | 304 |
+| 30d | 2026-11-04 | 1 | 3 | 6 | 0 | 3 | 4 |
+| last60d | 2026-10-05 | 1 | 7 | 6 | 1 | 10 | 11 |
+| 90d | 2026-09-05 | 1 | 13 | 7 | 2 | 11 | 18 |
+| last180d | 2026-06-07 | 1 | 46 | 7 | 15 | 18 | 50 |
+| 360d | 2025-12-09 | 2 | 153 | 7 | 68 | 51 | 159 |
+| last720d | 2024-12-14 | 5 | 275 | 7 | 151 | 64 | 303 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for Amber lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:48:18Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:06:16Z._
