@@ -14,14 +14,14 @@ x install Amber
 
 ## Code insight
 
-Total: **20,822** lines of code across **202** files in the top 5 languages.
+Total: **21,683** lines of code across **206** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 20,588 | 605 | 2,427 | 188 |
-| Toml | 73 | 2 | 12 | 4 |
+| Rust | 21,447 | 677 | 2,549 | 192 |
+| Toml | 74 | 2 | 12 | 4 |
 | Yaml | 60 | 0 | 6 | 2 |
-| Nix | 57 | 0 | 2 | 1 |
+| Nix | 58 | 1 | 3 | 1 |
 | Sh | 44 | 6 | 2 | 7 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **20,822** lines of code across **202** files in the top 5 languages.
 ## Release
 
 - **Latest**: `nightly` (2026-04-27)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-04
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 5,251 · **Forks**: 154 · **Open issues**: 460 · **Contributors**: 60
+- **Stars**: 5,250 · **Forks**: 154 · **Open issues**: 460 · **Contributors**: 61
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 513 · **Open PRs**: 7 · **Closed issues**: 360 · **Open issues**: 100 · **Commits**: 803
+- **Releases**: 14 · **Merged PRs**: 516 · **Open PRs**: 4 · **Closed issues**: 362 · **Open issues**: 98 · **Commits**: 806
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 3 | 6 | 0 | 3 | 4 |
-| last60d | 2026-10-05 | 1 | 7 | 6 | 1 | 10 | 11 |
-| 90d | 2026-09-05 | 1 | 13 | 7 | 2 | 11 | 18 |
-| last180d | 2026-06-07 | 1 | 46 | 7 | 15 | 18 | 50 |
-| 360d | 2025-12-09 | 2 | 153 | 7 | 68 | 51 | 159 |
-| last720d | 2024-12-14 | 5 | 275 | 7 | 151 | 64 | 303 |
+| 30d | 2026-11-05 | 1 | 5 | 4 | 0 | 3 | 7 |
+| last60d | 2026-10-06 | 1 | 9 | 4 | 3 | 8 | 14 |
+| 90d | 2026-09-06 | 1 | 16 | 4 | 4 | 9 | 21 |
+| last180d | 2026-06-08 | 1 | 48 | 4 | 16 | 15 | 53 |
+| 360d | 2025-12-10 | 2 | 156 | 4 | 68 | 47 | 162 |
+| last720d | 2024-12-15 | 5 | 278 | 4 | 153 | 62 | 306 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for Amber lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:06:16Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:25:15Z._
