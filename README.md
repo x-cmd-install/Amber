@@ -33,27 +33,27 @@ Total: **21,683** lines of code across **206** files in the top 5 languages.
 ## Release
 
 - **Latest**: `nightly` (2026-04-27)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-07
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 5,249 · **Forks**: 153 · **Open issues**: 460 · **Contributors**: 61
+- **Stars**: 5,250 · **Forks**: 153 · **Open issues**: 460 · **Contributors**: 61
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 516 · **Open PRs**: 5 · **Closed issues**: 362 · **Open issues**: 98 · **Commits**: 806
+- **Releases**: 14 · **Merged PRs**: 517 · **Open PRs**: 5 · **Closed issues**: 362 · **Open issues**: 98 · **Commits**: 807
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 5 | 5 | 0 | 3 | 0 |
-| last60d | 2026-10-07 | 1 | 9 | 5 | 3 | 8 | 0 |
-| 90d | 2026-09-07 | 1 | 15 | 5 | 4 | 9 | 0 |
-| last180d | 2026-06-09 | 1 | 47 | 5 | 16 | 14 | 0 |
-| 360d | 2025-12-11 | 2 | 153 | 5 | 67 | 47 | 0 |
-| last720d | 2024-12-16 | 5 | 277 | 5 | 152 | 62 | 306 |
+| 30d | 2026-11-08 | 1 | 5 | 5 | 0 | 3 | 8 |
+| last60d | 2026-10-09 | 1 | 10 | 5 | 3 | 8 | 14 |
+| 90d | 2026-09-09 | 1 | 16 | 5 | 4 | 9 | 21 |
+| last180d | 2026-06-11 | 1 | 47 | 5 | 16 | 14 | 49 |
+| 360d | 2025-12-13 | 2 | 145 | 5 | 65 | 47 | 137 |
+| last720d | 2024-12-18 | 5 | 276 | 5 | 151 | 62 | 304 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for Amber lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:32:13Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:27:29Z._
