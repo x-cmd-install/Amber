@@ -33,27 +33,27 @@ Total: **21,683** lines of code across **206** files in the top 5 languages.
 ## Release
 
 - **Latest**: `nightly` (2026-04-27)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-14
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 5,250 · **Forks**: 152 · **Open issues**: 460 · **Contributors**: 61
+- **Stars**: 5,250 · **Forks**: 153 · **Open issues**: 460 · **Contributors**: 61
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 517 · **Open PRs**: 5 · **Closed issues**: 362 · **Open issues**: 98 · **Commits**: 807
+- **Releases**: 14 · **Merged PRs**: 518 · **Open PRs**: 6 · **Closed issues**: 362 · **Open issues**: 98 · **Commits**: 808
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 4 | 5 | 0 | 2 | 8 |
-| last60d | 2026-10-14 | 1 | 10 | 5 | 3 | 8 | 13 |
-| 90d | 2026-09-14 | 1 | 15 | 5 | 3 | 9 | 20 |
-| last180d | 2026-06-16 | 1 | 44 | 5 | 15 | 13 | 48 |
-| 360d | 2025-12-18 | 2 | 127 | 5 | 57 | 40 | 117 |
-| last720d | 2024-12-23 | 4 | 274 | 5 | 150 | 62 | 299 |
+| 30d | 2026-11-14 | 1 | 5 | 6 | 0 | 2 | 9 |
+| last60d | 2026-10-15 | 1 | 11 | 6 | 3 | 8 | 14 |
+| 90d | 2026-09-15 | 1 | 16 | 6 | 3 | 9 | 21 |
+| last180d | 2026-06-17 | 1 | 45 | 6 | 15 | 13 | 49 |
+| 360d | 2025-12-19 | 2 | 127 | 6 | 55 | 40 | 118 |
+| last720d | 2024-12-24 | 4 | 275 | 6 | 150 | 61 | 300 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for Amber lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:59:47Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:28:45Z._
