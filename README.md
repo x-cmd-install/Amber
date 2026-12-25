@@ -14,11 +14,11 @@ x install Amber
 
 ## Code insight
 
-Total: **22,231** lines of code across **207** files in the top 5 languages.
+Total: **22,321** lines of code across **207** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 21,994 | 711 | 2,582 | 193 |
+| Rust | 22,084 | 715 | 2,584 | 193 |
 | Toml | 75 | 2 | 12 | 4 |
 | Yaml | 60 | 0 | 6 | 2 |
 | Nix | 58 | 1 | 3 | 1 |
@@ -33,27 +33,27 @@ Total: **22,231** lines of code across **207** files in the top 5 languages.
 ## Release
 
 - **Latest**: `nightly` (2026-04-27)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 5,245 · **Forks**: 160 · **Open issues**: 462 · **Contributors**: 67
+- **Stars**: 5,245 · **Forks**: 161 · **Open issues**: 462 · **Contributors**: 67
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 548 · **Open PRs**: 9 · **Closed issues**: 372 · **Open issues**: 90 · **Commits**: 838
+- **Releases**: 14 · **Merged PRs**: 551 · **Open PRs**: 10 · **Closed issues**: 372 · **Open issues**: 90 · **Commits**: 841
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 34 | 9 | 0 | 2 | 36 |
-| last60d | 2026-10-25 | 1 | 39 | 9 | 10 | 3 | 40 |
-| 90d | 2026-09-25 | 1 | 43 | 9 | 10 | 4 | 50 |
-| last180d | 2026-06-27 | 1 | 74 | 9 | 20 | 8 | 78 |
-| 360d | 2025-12-29 | 2 | 140 | 9 | 57 | 26 | 146 |
-| last720d | 2025-01-03 | 4 | 301 | 9 | 157 | 53 | 329 |
+| 30d | 2026-11-25 | 1 | 35 | 10 | 0 | 2 | 39 |
+| last60d | 2026-10-26 | 1 | 41 | 10 | 8 | 3 | 43 |
+| 90d | 2026-09-26 | 1 | 46 | 10 | 10 | 4 | 53 |
+| last180d | 2026-06-28 | 1 | 77 | 10 | 20 | 8 | 81 |
+| 360d | 2025-12-30 | 2 | 143 | 10 | 57 | 26 | 149 |
+| last720d | 2025-01-04 | 4 | 304 | 10 | 156 | 53 | 332 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for Amber lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:41:58Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:59:19Z._
