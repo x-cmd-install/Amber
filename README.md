@@ -38,22 +38,22 @@ Total: **22,321** lines of code across **207** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,245 · **Forks**: 161 · **Open issues**: 462 · **Contributors**: 67
+- **Stars**: 5,244 · **Forks**: 161 · **Open issues**: 462 · **Contributors**: 67
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 551 · **Open PRs**: 10 · **Closed issues**: 372 · **Open issues**: 90 · **Commits**: 841
+- **Releases**: 14 · **Merged PRs**: 551 · **Open PRs**: 12 · **Closed issues**: 372 · **Open issues**: 90 · **Commits**: 841
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 35 | 10 | 0 | 2 | 39 |
-| last60d | 2026-10-26 | 1 | 41 | 10 | 8 | 3 | 43 |
-| 90d | 2026-09-26 | 1 | 46 | 10 | 10 | 4 | 53 |
-| last180d | 2026-06-28 | 1 | 77 | 10 | 20 | 8 | 81 |
-| 360d | 2025-12-30 | 2 | 143 | 10 | 57 | 26 | 149 |
-| last720d | 2025-01-04 | 4 | 304 | 10 | 156 | 53 | 332 |
+| 30d | 2026-11-26 | 1 | 35 | 12 | 0 | 2 | 39 |
+| last60d | 2026-10-27 | 1 | 41 | 12 | 8 | 3 | 43 |
+| 90d | 2026-09-27 | 1 | 46 | 12 | 10 | 4 | 53 |
+| last180d | 2026-06-29 | 1 | 76 | 12 | 20 | 8 | 81 |
+| 360d | 2025-12-31 | 2 | 142 | 12 | 57 | 26 | 149 |
+| last720d | 2025-01-05 | 4 | 303 | 12 | 155 | 53 | 330 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for Amber lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:59:19Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:38:24Z._
