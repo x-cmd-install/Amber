@@ -1,0 +1,132 @@
+about:
+  description: "💎 Amber the programming language compiled to Bash/Ksh/Zsh"
+  license: LGPL-3.0
+  homepage: https://amber-lang.com
+  head: a83a396
+  archived: false
+  latestVersion: "nightly"
+  latestRelease: "0.6.0-alpha"
+  latestPrerelease: "nightly"
+  collectedAt: 2027-01-02T07:17:19Z
+timeline:
+  created: 2022-07-20
+  lastCommit: 2027-01-01
+  lastVersion: 2027-01-02
+  lastRelease: 2026-04-27
+  lastPrerelease: 2027-01-02
+popularity:
+  star: 5246
+  watcher: 22
+  fork: 164
+  release: 14
+  contributor: 72
+  pullRequest: 735
+  issue: 506
+language:
+  Rust: 943449
+  Shell: 2105
+  Nix: 1646
+totalBytes: 947200
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 1
+    mergedPR: 107
+    openPR: 13
+    closedIssue: 37
+    openIssue: 9
+    commit: 112
+  last60d:
+    since: 2026-11-03
+    release: 1
+    mergedPR: 114
+    openPR: 13
+    closedIssue: 43
+    openIssue: 9
+    commit: 116
+  last90d:
+    since: 2026-10-04
+    release: 1
+    mergedPR: 118
+    openPR: 13
+    closedIssue: 47
+    openIssue: 10
+    commit: 123
+  last180d:
+    since: 2026-07-06
+    release: 1
+    mergedPR: 148
+    openPR: 13
+    closedIssue: 56
+    openIssue: 15
+    commit: 153
+  last360d:
+    since: 2026-01-07
+    release: 2
+    mergedPR: 214
+    openPR: 13
+    closedIssue: 95
+    openIssue: 31
+    commit: 221
+  last720d:
+    since: 2025-01-12
+    release: 4
+    mergedPR: 377
+    openPR: 13
+    closedIssue: 196
+    openIssue: 55
+    commit: 403
+total:
+  release: 14
+  mergedPR: 625
+  openPR: 13
+  closedIssue: 416
+  openIssue: 90
+  commit: 915
+---
+path: /home/runner/.x-repo/github.com/amber-lang/Amber
+collectedAt: 2027-01-02T07:17:21Z
+loc:
+  Rust:
+    code: 23881
+    comments: 762
+    blanks: 2762
+    files: 196
+  Toml:
+    code: 76
+    comments: 2
+    blanks: 12
+    files: 4
+  Yaml:
+    code: 60
+    comments: 0
+    blanks: 6
+    files: 2
+  Nix:
+    code: 58
+    comments: 1
+    blanks: 3
+    files: 1
+  Sh:
+    code: 48
+    comments: 8
+    blanks: 2
+    files: 8
+  Markdown:
+    code: 0
+    comments: 173
+    blanks: 70
+    files: 5
+  Text:
+    code: 0
+    comments: 11
+    blanks: 0
+    files: 7
+total:
+  code: 24175
+  comments: 1582
+  blanks: 2889
+  files: 223
+---
+
+---
