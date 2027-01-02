@@ -33,27 +33,27 @@ Total: **24,123** lines of code across **211** files in the top 5 languages.
 ## Release
 
 - **Latest**: `nightly` (2026-04-27)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 5,247 · **Forks**: 164 · **Open issues**: 506 · **Contributors**: 72
+- **Stars**: 5,246 · **Forks**: 164 · **Open issues**: 506 · **Contributors**: 72
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 624 · **Open PRs**: 12 · **Closed issues**: 416 · **Open issues**: 90 · **Commits**: 914
+- **Releases**: 14 · **Merged PRs**: 625 · **Open PRs**: 13 · **Closed issues**: 416 · **Open issues**: 90 · **Commits**: 915
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 106 | 12 | 37 | 9 | 111 |
-| last60d | 2026-11-02 | 1 | 113 | 12 | 45 | 10 | 115 |
-| 90d | 2026-10-03 | 1 | 117 | 12 | 47 | 10 | 122 |
-| last180d | 2026-07-05 | 1 | 148 | 12 | 56 | 15 | 152 |
-| 360d | 2026-01-06 | 2 | 213 | 12 | 95 | 31 | 220 |
-| last720d | 2025-01-11 | 4 | 376 | 12 | 196 | 55 | 402 |
+| 30d | 2026-12-03 | 1 | 107 | 13 | 37 | 9 | 112 |
+| last60d | 2026-11-03 | 1 | 114 | 13 | 43 | 9 | 116 |
+| 90d | 2026-10-04 | 1 | 118 | 13 | 47 | 10 | 123 |
+| last180d | 2026-07-06 | 1 | 148 | 13 | 56 | 15 | 153 |
+| 360d | 2026-01-07 | 2 | 214 | 13 | 95 | 31 | 221 |
+| last720d | 2025-01-12 | 4 | 377 | 13 | 196 | 55 | 403 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for Amber lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:37:25Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:17:26Z._
